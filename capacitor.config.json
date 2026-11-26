@@ -1,0 +1,9 @@
+{
+  "appId": "com.atlashava.weather",
+  "appName": "Atlas Hava",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false
+  }
+}

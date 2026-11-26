@@ -1,0 +1,17 @@
+{
+  "name": "atlas-hava-android",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Atlas Hava advanced weather dashboard Android application",
+  "scripts": {
+    "android:sync": "cap sync android",
+    "android:open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.4.3",
+    "@capacitor/core": "7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.4.3"
+  }
+}
